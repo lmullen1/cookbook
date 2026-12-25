@@ -56,7 +56,7 @@ function openRecipe(title) {
 
     const homeButton = document.createElement("button");
     homeButton.className = "homeButton";
-    homeButton.textContent = "🏠 Home";
+    homeButton.textContent = "Home";
     homeButton.onclick = showHome;
 
     const backButton = document.createElement("button");
@@ -130,7 +130,7 @@ function renderInstructions(recipe) {
 function displayRecipes(recipeList, title) {
 
     content.innerHTML = `
-        <button class="homeButton" onclick="showHome()">🏠 Home</button>
+        <button class="homeButton" onclick="showHome()">Home</button>
         <h2>${title}</h2>
         <div id="recipeGrid"></div>
     `;
