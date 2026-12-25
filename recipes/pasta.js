@@ -57,5 +57,32 @@ const pastaRecipes = [
                 ]
             }
         ]
-    } // End 3-sauce Baked Spaghetti
+    }, // End 3-sauce Baked Spaghetti
+    {"title": "Baked Ziti",
+        "category": "Pasta",
+        "ingredients": [
+            "1 lb ziti",
+            "1 lb ground beef",
+            "1 onion, diced",
+            "1 clove of garlic",
+            "28 oz can of crushed tomatoes",
+            "1 tsp dried basil",
+            "1 tsp dried oregano",
+            "1/2 tsp salt",
+            "1/4 tsp pepper",
+            "16 oz mozzerella cheese",
+            "1/4 cup parmesan cheese"
+        ],
+        "instructions": [
+            "Cook pasta to package directions",
+            "Brown the ground beef, remove and wipe out pan",
+            "Add onion and garlic to pan",
+            "Add tomatoes, basil, oregano, salt, pepper, and beef, simmer for 15 minutes",
+            "Preheat oven to 375",
+            "Drain ziti and mix in all but 1 cup of sauce and stir in mozzerella",
+            "Spoon into 9x13 pan",
+            "Sprinkle with parmesean and bake for 40 minutes",
+            "Serve remaining sauce on the side"
+        ]
+    } // End Baked Ziti
 ];

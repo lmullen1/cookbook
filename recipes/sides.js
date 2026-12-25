@@ -22,5 +22,23 @@ const sideRecipes = [
             "Pour into baking pan",
             "Bake for 40-45 minutes"
         ]
-    } // End Ooeg Gooey Mac and Cheese
+    }, // End Ooeg Gooey Mac and Cheese
+    {"title": "Spaetzle",
+        "category": "Sides",
+        "ingredients": [
+            "1 1/2 cups flour",
+            "3/4 tsp salt",
+            "2 eggs, beaten",
+            "1/2 cup water",
+            "2 quarts boling water",
+            "2 tsp salt"
+        ],
+        "instructions": [
+            "Combine first 4 ingredients",
+            "Beat until spoon",
+            "Drop into boiling salted water",
+            "Boil until floating",
+            "Remove and add butter"
+        ]
+    }
 ];

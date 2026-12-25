@@ -223,7 +223,7 @@ const dessertRecipes = [
             "1/4 lb butter or margerine",
             "1/8 lb crisco",
             "3 beaten eggs",
-            "3/4 cup evapoeated milk",
+            "3/4 cup evaporated milk",
             "Pie filling (preferably Solo brand)"
         ],
         "instructions": [
@@ -236,7 +236,7 @@ const dessertRecipes = [
         ]
     }, // End Finnish Tarts
     {"title": "Gluten-Free Maple Almond Apricot Tart",
-        "category": "Dessert",
+        "category": "Desserts",
         "ingredients": [
             {"section": "Crust",
                 "items": [
@@ -379,7 +379,7 @@ const dessertRecipes = [
             "3 1/2 cup flour",
             "1 tsp salt",
             "1 tsp baking soda",
-            "2 pkgs kisses"
+            "2 pkgs hershey kisses"
         ],
         "instructions": [
             "Cream butter and sugars",
@@ -451,6 +451,165 @@ const dessertRecipes = [
             {"section": "Glaze",
                 "steps": [
                     "Whisk glaze ingredients together and drizzle on top of cooled bars"
+                ]
+            }
+        ]
+    }, //End Peach Cobbler Bars
+    {"title": "Key Lime Pie",
+        "category": "Desserts",
+        "ingredients": [
+            "28 oz can sweetened condensed milk",
+            "1/2 cup sour cream",
+            "3/4 cup lime juice",
+            "Zezt from 2-4 limes"
+        ],
+        "instructions": [
+            "Preheat oven to 350",
+            "Whisk together all ingredients and pour into graham cracker crust",
+            "Bake for 10 minutes",
+            "Top with whipped cream"
+        ]
+    }, // End Key Lime Pie
+    {"title": "Magic Cookie Bars",
+        "category": "Desserts",
+        "ingredients": [
+            "1/2 cup melted butter",
+            "1 1/2 cups graham cracker crumbs",
+            "1 cup chopped nuts",
+            "1 cup chocolate chips",
+            "1 cup butterscotch chips",
+            "1 1/3 cup flaked coconut",
+            "15 ox can of sweetened condensed milk"
+        ],
+        "instructions": [
+            "preheat oven to 350",
+            "Pour butter into bottom of 9x13 pan",
+            "Add remaining ingredients in named order",
+            "Bake for 25 minutes"
+        ]
+    },
+    {"title": "Carrot Cake Cookies",
+        "category": "Desserts",
+        "ingredients": [
+            {"section": "Cookies",
+                "items": [
+                    "2 cups grated carrots",
+                    "2 1/2 cups flour",
+                    "1 tsp baking soda",
+                    "2 tsp ground cinnamon",
+                    "1/2 tsp ground nutmeg",
+                    "1/2 tsp salt",
+                    "1 cup butter",
+                    "1 cup sugar",
+                    "3/4 cup light brown sugar",
+                    "2 large eggs",
+                    "3 tsp vanilla extrzct",
+                    "1/2 cup chopped pecans"
+                ]
+            },
+            {"section": "Brown Butter Frosting",
+                "items": [
+                    "1/2 cup browned butter, cooled",
+                    "8 oz cream cheese",
+                    "1 tsp cround cinnamon",
+                    "2 tsp vanilla extract",
+                    "4 cups powdered sugar"
+                ]
+            }
+        ],
+        "instructions": [
+            {"section": "Cookies",
+                "steps": [
+                    "Preheat oven to 50 and line 2 baking sheets from parchment paper",
+                    "Mix flour, baking soda, cinnamon, nutmeg, and salt",
+                    "Cream butter and sugars",
+                    "Add eggs and vanilla extract",
+                    "Add the dry ingredients, carrots, and pecans",
+                    "Scoop onto baking sheets, bake for 10-12 minutes"
+                ]
+            },
+            {"section": "Brown Butter Frosting",
+                "steps": [
+                    "Beat brown butter until smooth",
+                    "Add crream cheese, vanilla extract, and cinnamon",
+                    "Gradually add powdered sugar"
+                ]
+            }
+        ]
+    }, // End Carrot Cake Cookies
+    {"title": "Chocolate Chip Cookies",
+        "category": "Desserts",
+        "ingredients": [
+            "1 3/4 cups flour",
+            "1/4 tsp baking powder",
+            "1 cup butter, softened",
+            "1 tsp vanilla",
+            "1 cup sugar",
+            "1/2 cup brown sugar",
+            "1 egg",
+            "1/3 cup unsweetened cocoa",
+            "2 Tbsp milk",
+            "1 cup chopped nuts",
+            "6 oz chocolate chips"
+        ],
+        "instructions": [
+            "Stir together flour and baking soda",
+            "Cream butter, add vanilla and sugars",
+            "Beat in egg",
+            "Slowly stir in cocoa powder and milk",
+            "Stir in flour",
+            "Stir in nuts and chocolate chips",
+            "Bake at 350 for 12-13 minutes"
+        ]
+    }, // End Chocolate Chip Cookies
+    {"title": "German Chocolate Cake",
+        "category": "Desserts",
+        "ingredients": [
+            {"section": "Cake",
+                "items": [
+                    "4 oz Bakers German Sweet Chocolate",
+                    "1/2 cup boiling water",
+                    "1 cup butter",
+                    "2 cups sugar",
+                    "4 egg yolks",
+                    "1 tsp vanilla",
+                    "2 1/2 cups flour",
+                    "1/2 tsp salt",
+                    "1 cup buttermilk",
+                    "4 egg whites, stiffly beaten"
+                ]
+            },
+            {"section": "Filling",
+                "items": [
+                    "1 cup evaporated milk",
+                    "1 cup sugar",
+                    "3 egg yolks",
+                    "1/2 cup butter",
+                    "1 tsp vanilla",
+                    "1 1/3 cups shredded coconut",
+                    "1 cup chopped pecans"
+                ]
+            }
+        ],
+        "instructions": [
+            {"section": "Cake",
+                "steps": [
+                    "Melt chocolate in water, then cool",
+                    "Cream butter and suggar",
+                    "Add egg yolks, one at a time",
+                    "Add melted chocolate and vanilla",
+                    "Mix flour, salt, and baking soda, alternate with buttermilk",
+                    "Fold in egg whites",
+                    "Pour into three 8-9 inch layer pans",
+                    "Bake at 350 for 30-40 minutes"
+                ]
+            },
+            {"section": "Filling",
+                "steps": [
+                    "Combine evaporated milk, sugar, egg yolks, butter, and vanilla",
+                    "Cook over medium heat until thickened, 12 minutes",
+                    "Add coconut and pecans, beat until thick",
+                    "Only frost tops of layers"
                 ]
             }
         ]

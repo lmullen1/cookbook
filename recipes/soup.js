@@ -80,5 +80,29 @@ const soupRecipes = [
             "Cook for 5 minutes, if it looks too thick add more broth",
             "Serve immediately with any toppings wnated"
         ]
-    } // End Green Chili
+    }, // End Green Chili
+    {"title": "Chili",
+        "category": "Soups and Stews",
+        "ingredients": [
+            "2 1/2 lbs round steak, cut into small pieces",
+            "2 lbs italian sausage",
+            "1 1/2 spanish onions",
+            "1 green pepper",
+            "2 cloves of garlic",
+            "32 oz stewed tomatoes",
+            "4 tsp chili powder",
+            "1 tsp cayenne pepper",
+            "2 tsp ground cummin",
+            "1 tsp mexican oregano",
+            "3/4 tsp sugar",
+            "2 jars of salsa",
+            "1 can of beer"
+        ],
+        "instructions": [
+            "Brown meat and drain",
+            "Add pepper, onion, and garlic, cook for 20 minutes",
+            "Add remaining ingredients exepr beer and simmer for 3 hours",
+            "Add beer and simmer for 15 minutes"
+        ]
+    } // End Chili
 ];

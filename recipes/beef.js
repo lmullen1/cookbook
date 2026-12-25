@@ -75,7 +75,7 @@ const beefRecipes = [
             "Bake for 30 minutes, uncover and bake for 15-20 minutes"
         ]
     }, // End Beef and Bean Stuffed Peppers
-    {"titel": "Five-Spice Steak Bowl",
+    {"title": "Five-Spice Steak Bowl",
         "category": "Beef",
         "ingredients": [
             "2 thin-cut rib-eye steaks",
@@ -125,5 +125,45 @@ const beefRecipes = [
             "Top with mozzarella and red onion, broil for 2-3 minutes",
             "Slice the steak into think slices and top rolls, drizzle with steak sauce"
         ]
-    } // End Steakhouse Ciabatta Pizzas
+    }, // End Steakhouse Ciabatta Pizzas
+    {"title": "Pasties",
+        "category": "Beef",
+        "ingredients": [
+        {"section": "Crust",
+                "items": [
+                    "3 lbs flour",
+                    "1 lb shortening",
+                    "1 Tbsp salt",
+                    "1 1/4 cup water"
+                ]
+            },
+        {"section": "Filling",
+                "items": [
+                    "10 lbs potatoes",
+                    "6 lbs carrots",
+                    "10 lbs ground beef",
+                    "3 lbs onions",
+                 "3 Tbsp salt",
+                 "1 Tbsp pepper"
+                ]
+            }
+        ],
+        "instructions": [
+            {"section": "Crust",
+                "items": [
+                    "Cut shortening into flour",
+                    "Add salt and water",
+                    "Roll dough into 3 1/2 ounce balls"
+                ]
+            },
+            {"section": "Filling",
+                "items": [
+                    "Chop potatoes, onions, and carrots",
+                    "Mix all filling ingredients",
+                    "Roll each dough dall into a circle, fill with 1 cup of filling",
+                    "Bake at 400 for 15 minutes, then 350 for 30 minutes"
+                ]
+            }
+        ]
+    }
 ];
